@@ -9,7 +9,6 @@
 
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import 'package:flutter_animate/flutter_animate.dart';
 
 import '../controllers/weather_controller.dart';
 import '../models/weather_model.dart';
